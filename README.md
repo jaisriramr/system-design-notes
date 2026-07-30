@@ -1,2 +1,22 @@
-# system-design-notes
-A curated collection of architecture decision records (ADRs), system design case studies, distributed systems concepts, Java internals, AWS architecture notes, and engineering design explorations. This repository documents the reasoning, trade-offs, and decisions behind building scalable, reliable, and maintainable software systems.
+# Engineering Design Portfolio
+
+A collection of production-style system design documents that explore the architecture, trade-offs, and engineering decisions behind building scalable, reliable, and secure distributed systems.
+
+Each design focuses on:
+
+- Problem statement
+- Functional and non-functional requirements
+- Capacity planning
+- High-level architecture
+- AWS reference architecture
+- Data models
+- Event flows
+- Failure handling
+- Scalability
+- Security
+- Monitoring
+- Trade-offs
+- Alternative designs
+- Architecture Decision Records (ADRs)
+
+The goal of this repository is to demonstrate engineering reasoning and architecture design rather than implementation details.
